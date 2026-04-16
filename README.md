@@ -1,2 +1,26 @@
 # Bright-TV-CASE-STUDY
 Analysis of the bright tv company
+# BY: SEAN CHAKAMBA
+# EMAIL:seanchakamba1@gmail.com
+
+## Tools used
+-Databricks SQL
+-Excel
+-Canva
+-Miro
+-GitHub
+
+## Dataset
+1. user profiles
+2. viewership
+
+## Analysis Performed
+-Demographic segmentation
+-Viewership trends
+-Content popularity
+-Consumption timing
+
+## Key findings 
+-Peak usage occurs on the weekends
+-Sports content dominates viewing 
+-Gauteng has the highest subscriber base
