@@ -4,11 +4,11 @@ Analysis of the bright tv company
 # EMAIL:seanchakamba1@gmail.com
 
 ## Tools used
--Databricks SQL
--Excel
--Canva
--Miro
--GitHub
+-Databricks SQL (Data transformation & queries)
+-Excel (Pivot tables & charts)
+-Canva(Presentation)
+-Miro(Project planning)
+-GitHub(Documentation)
 
 ## Dataset
 1. user profiles
