@@ -2,6 +2,7 @@
 Analysis of the bright tv company
 # BY: SEAN CHAKAMBA
 # EMAIL:seanchakamba1@gmail.com
+## https://github.com/seanchakamba1-bit/Bright-TV-CASE-STUDY/invitations
 
 ## Tools used
 -Databricks SQL (Data transformation & queries)
